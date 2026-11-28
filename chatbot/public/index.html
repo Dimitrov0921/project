@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nova</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Nova</h1>
+    <div class="header-actions">
+      <button id="memoryBtn" aria-label="View memory">Memory</button>
+      <button id="clearBtn" aria-label="Clear chat">Clear chat</button>
+    </div>
+  </header>
+
+  <main id="chat" role="log" aria-live="polite"></main>
+
+  <form id="form">
+    <input type="text" id="input" placeholder="Message Nova..." autocomplete="off">
+    <button type="submit" id="sendBtn">Send</button>
+  </form>
+
+  <aside id="memoryPanel" role="dialog" aria-label="Memory panel" hidden>
+    <div class="panel-header">
+      <h2>Nova's Memory</h2>
+      <button id="closePanel" aria-label="Close panel">×</button>
+    </div>
+    <div id="memoryContent"></div>
+    <button id="forgetBtn" class="danger">Forget everything</button>
+  </aside>
+
+  <div id="overlay" hidden></div>
+
+  <script type="module" src="script.js"></script>
+</body>
+</html>

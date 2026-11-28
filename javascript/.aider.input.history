@@ -1,0 +1,107 @@
+
+# 2026-10-06 15:05:39.082523
++n
+
+# 2026-10-06 15:07:27.633752
++y
+
+# 2026-10-06 15:09:33.212293
++hello
+
+# 2026-10-06 15:11:03.781552
++n
+
+# 2026-10-06 15:11:06.212266
++hello
+
+# 2026-10-06 15:16:01.501173
++In javascript/index.js add:
++1. function sum(a, b) returning a + b
++2. class Counter with count, increment(), reset()
++3. a for loop that logs 1..5
++4. an if/else that checks if a number is even or odd
++
++In index.html add a button "Run" and a <div id="out">.
++Clicking Run uses the above and shows results in #out.
++Link index.js. In style.css style the button and #out simply.
+
+# 2026-10-06 15:16:44.085114
++n
+
+# 2026-10-06 15:16:51.840021
++y
+
+# 2026-10-06 15:27:24.152930
++/add javascript/index.html javascript/style.css javascript/index.js
+
+# 2026-10-06 15:27:49.457133
++n
+
+# 2026-10-06 15:28:21.948721
++/add index.html style.css index.js
+
+# 2026-10-06 15:29:36.167168
++now would you write js function, loop condition , class if statements for learning including html and css
+
+# 2026-10-06 15:30:50.988621
++/edit
+
+# 2026-10-06 15:31:16.714506
++/edit now would you write js function, loop condition , class if statements for learning including html and css
+
+# 2026-10-06 15:31:20.958931
++now would you write js function, loop condition , class if statements for learning including html and css
+
+# 2026-10-06 15:34:43.564852
++n
+
+# 2026-10-06 15:35:14.526481
++/add index.js style.css index.html
+
+# 2026-10-06 15:35:35.329862
++can you write js html css all the types of every code for learning
+
+# 2026-10-06 15:38:56.361184
++write js function class loop condition if statement in index js
+
+# 2026-10-06 15:39:14.148489
++y
+
+# 2026-10-06 15:39:14.153005
++/run xdg-open index.html
+
+# 2026-10-06 15:39:14.153021
++/run xdg-open index.html
+
+# 2026-10-06 15:40:50.509472
++y
+
+# 2026-10-06 16:17:40.392561
++can you make folder called storage and after that move the index js file into there please
+
+# 2026-10-06 16:18:04.059973
++n
+
+# 2026-10-06 16:19:53.179717
++can you make folder called storage and after that move the index js file into there
+
+# 2026-10-06 16:20:12.940917
++yesy
+
+# 2026-10-06 16:20:19.256319
++yes
+
+# 2026-10-06 16:21:03.611073
++no
+
+# 2026-10-07 15:32:28.825801
++n
+
+# 2026-10-07 15:32:34.630533
++hello
+
+# 2026-10-07 15:34:23.846213
++n
+
+# 2026-10-07 15:34:27.746340
++hey
